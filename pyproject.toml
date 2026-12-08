@@ -35,7 +35,8 @@ classifiers = [
   "Topic :: Scientific/Engineering :: Mathematics",
   "Typing :: Typed"
 ]
-version="0.8.0.1"
+version = "0.8.0.1"
+dynamic = ["description"]
 dependencies = [
   "boltons >=20.1",
   "cf_xarray>=0.10.0",
